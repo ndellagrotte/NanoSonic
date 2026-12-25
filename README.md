@@ -6,6 +6,8 @@
 > NanoSonic was basically a tech demo for its integrated EQ and EQ wizard. I never really wanted to build an entire music player from scratch as a complete noob at Android dev, but I don't regret it at all. It was fun, and a great learning experience.
 >
 > The fork has an even more polished EQ experience than NanoSonic, and it supports 32-bit audio too. It's the best of both worlds: my EQ tech and UI, inside Alexander's much more polished music player, [Auxio](https://github.com/OxygenCobalt/Auxio).
+>
+> If you'd rather stream than play local files, check out [Metrolist](https://github.com/MetrolistGroup/Metrolist), a really good YouTube Music frontend. I also did its EQ implementation, which was largely ported from NanoSonic's own code.
 
 **A minimalist, offline-first Android music player with accessible and powerful parametric EQ**
 
